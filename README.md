@@ -16,52 +16,54 @@ Installation
 
 Clone the repository:
 
-bash
+```bash
 git clone https://github.com/YOUR_USERNAME/PeekingPixels.git
 cd PeekingPixels
-
+```
 
 Install dependencies:
 
-bash
+```bash
 pip install -r requirements.txt
+```
 
 Usage
 
 Start the interactive CLI:
 
-bash
+```bash
 python3 PeekingPixels.py
-
+```
 
 Generate pixelated characters:
 
-bash
+```bash
 python3 PeekingPixels.py --digits "HELLO123" --grid 2x4
-
+```
 
 Customize colors and fonts:
 
-bash
+```bash
 python3 PeekingPixels.py --bg "#2f3a8c" --fg "#ffffff" --font "DejaVu Sans:bold"
-
+```
 
 Analyze an image:
 
-bash
+```bash
 python3 PeekingPixels.py --image code.png --grids 2x4,3x6,4x8
-
+```
 
 View available fonts:
 
-bash
+```bash
 python3 PeekingPixels.py --list-fonts
-
+```
 
 View all available arguments:
 
-bash
+```bash
 python3 PeekingPixels.py --help
+```
 
 Puzzle Generator
 
